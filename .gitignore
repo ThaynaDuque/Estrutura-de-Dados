@@ -1,0 +1,7 @@
+# Node/TS
+node_modules/
+dist/
+*.log
+.env
+# VS Code
+.vscode/
